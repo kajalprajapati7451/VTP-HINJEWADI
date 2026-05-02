@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="VTP Hinjewadi Pune - Premium 2 & 3 BHK Apartments in Pune's IT Hub.">
+  <title>VTP Hinjewadi Pune | Premium 2 & 3 BHK Apartments</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- COMING SOON BANNER
+<div class="coming-soon-banner">
+  <i class="fas fa-star me-2"></i>Launching Soon — Register Your Interest Today &amp; Get Exclusive Pre-Launch Pricing!
+</div> -->
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg sticky-top" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand" href="#home">
+      <span class="brand-text">VTP <span class="brand-accent">Hinjewadi</span></span>
+      <small class="brand-sub">Pune</small>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-center gap-1">
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#highlights">Highlights</a></li>
+        <li class="nav-item"><a class="nav-link" href="#amenities">Amenities</a></li>
+        <li class="nav-item"><a class="nav-link" href="#location">Location</a></li>
+        <li class="nav-item"><a class="nav-link" href="#floorplans">Floor Plans</a></li>
+        <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+        <li class="nav-item"><a class="nav-link btn-nav-cta" href="#contact">Enquire Now</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero-section" id="home">
+  <div class="hero-overlay"></div>
+  <div class="container h-100">
+    <div class="row h-100 align-items-center gy-5">
+      <div class="col-lg-6 text-center" data-aos="fade-right">
+        <div class="coming-soon-badge">Coming Soon</div>
+        <h1 class="hero-title">VTP Hinjewadi <span>Pune</span></h1>
+        <p class="hero-tagline">Experience Elevated Living at Pune's IT Hub</p>
+        <div class="hero-badges d-flex flex-wrap gap-2 justify-content-center my-3">
+          <span class="badge-item"><i class="fas fa-home"></i> 2 &amp; 3 BHK</span>
+          <span class="badge-item"><i class="fas fa-map-marker-alt"></i> Hinjewadi, Pune</span>
+          <span class="badge-item"><i class="fas fa-rupee-sign"></i> Price on Request</span>
+        </div>
+        <ul class="hero-bullets">
+          <li><i class="fas fa-check-circle"></i> Adjacent to Rajiv Gandhi Infotech Park</li>
+          <li><i class="fas fa-check-circle"></i> World-class Amenities &amp; Green Spaces</li>
+          <li><i class="fas fa-check-circle"></i> Smart &amp; Spacious Floor Plans</li>
+        </ul>
+        <div class="d-flex flex-wrap gap-3 justify-content-center mt-4">
+          <a href="#contact" class="btn btn-primary-custom">Get Cost Sheet</a>
+          <a href="tel:+919999999999" class="btn btn-outline-custom"><i class="fas fa-phone me-2"></i>Call Now</a>
+        </div>
+      </div>
+      <div class="col-lg-5 col-md-8 mx-auto mx-lg-0 ms-lg-auto" data-aos="fade-left">
+        <div class="hero-form-card">
+          <h4 class="form-title">Book a Free Site Visit</h4>
+          <p class="form-subtitle">Get exclusive details &amp; pre-launch offers</p>
+          <form id="heroForm" onsubmit="submitHeroForm(event)">
+            <div class="mb-3">
+              <input type="text" class="form-control custom-input" placeholder="Your Full Name *" required>
+            </div>
+            <div class="mb-3">
+              <input type="tel" class="form-control custom-input" placeholder="Your Phone Number *" required>
+            </div>
+            <div class="mb-3">
+              <select class="form-select custom-input">
+                <option value="">I'm interested in...</option>
+                <option>2 BHK Apartment</option>
+                <option>3 BHK Apartment</option>
+                <option>Book Site Visit</option>
+                <option>Get Cost Sheet</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-form-submit w-100">
+              <i class="fas fa-calendar-check me-2"></i>Book Site Visit
+            </button>
+            <p class="form-privacy mt-2"><i class="fas fa-lock me-1"></i> Your details are safe. We respect your privacy.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-indicator">
+    <a href="#about"><i class="fas fa-chevron-down"></i></a>
+  </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section class="about-section section-pad" id="about">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6" data-aos="fade-right">
+        <div class="about-image-wrap">
+          <img src="images/about.jfif" alt="VTP Hinjewadi Pune" class="about-real-img">
+          <div class="about-badge-float">
+            <span>Premium</span>
+            <strong>2 &amp; 3 BHK</strong>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6" data-aos="fade-left">
+        <div class="section-label">About The Project</div>
+        <h2 class="section-title">A Modern Address in Pune's IT Hub</h2>
+        <p class="section-text">VTP Hinjewadi Pune is a contemporary residential project designed for those who want to stay close to the city's thriving IT corridor while enjoying a comfortable and well-balanced lifestyle. Located in Hinjewadi, one of Pune's most sought-after residential and commercial zones, the project offers a perfect combination of convenience, connectivity, and modern living.</p>
+        <p class="section-text">With smartly designed 2 and 3 BHK apartments, this development caters to working professionals, families, and investors looking for a property in a high-demand location.</p>
+        <div class="row mt-4 g-3">
+          <div class="col-6"><div class="about-feature"><i class="fas fa-home"></i><span>2 &amp; 3 BHK Homes</span></div></div>
+          <div class="col-6"><div class="about-feature"><i class="fas fa-map-marker-alt"></i><span>Prime IT Location</span></div></div>
+          <div class="col-6"><div class="about-feature"><i class="fas fa-leaf"></i><span>Green Open Spaces</span></div></div>
+          <div class="col-6"><div class="about-feature"><i class="fas fa-shield-alt"></i><span>24/7 Security</span></div></div>
+        </div>
+        <a href="#contact" class="btn btn-primary-custom mt-4">Enquire Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECT HIGHLIGHTS -->
+<section class="highlights-section section-pad" id="highlights">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <div class="section-label mx-auto">Project Highlights</div>
+      <h2 class="section-title">A Lifestyle Beyond Four Walls</h2>
+      <p class="section-subtitle">Unlike traditional housing developments, VTP Hinjewadi focuses on delivering a lifestyle that goes beyond just four walls. The project is thoughtfully planned with a blend of architecture, open spaces, and lifestyle features.</p>
+    </div>
+    <div class="row g-4 mb-5">
+      <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+        <div class="stat-card"><div class="stat-number" data-count="2">0</div><div class="stat-label">BHK Configurations</div></div>
+      </div>
+      <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+        <div class="stat-card"><div class="stat-number" data-count="15">0</div><div class="stat-label">Lifestyle Amenities</div></div>
+      </div>
+      <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+        <div class="stat-card"><div class="stat-number" data-count="5">0</div><div class="stat-label">Min to IT Park</div></div>
+      </div>
+      <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+        <div class="stat-card"><div class="stat-number" data-count="100">0</div><div class="stat-label">% Vastu Compliant</div></div>
+      </div>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="highlight-card"><div class="highlight-icon"><i class="fas fa-drafting-compass"></i></div><h5>Smart Architecture</h5><p>Thoughtfully planned layouts that maximize usable space ensuring comfort without compromising style.</p></div>
+      </div>
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="highlight-card"><div class="highlight-icon"><i class="fas fa-wind"></i></div><h5>Natural Ventilation</h5><p>Large windows and well-ventilated rooms that allow natural light and fresh air throughout the day.</p></div>
+      </div>
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+        <div class="highlight-card"><div class="highlight-icon"><i class="fas fa-gem"></i></div><h5>Premium Finishes</h5><p>Quality fittings, contemporary finishes, and elegant interiors carefully curated for a premium feel.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- THOUGHTFULLY DESIGNED HOMES -->
+<section class="homes-section section-pad" id="homes">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6" data-aos="fade-right">
+        <div class="section-label">Thoughtfully Designed Homes</div>
+        <h2 class="section-title">Homes Built for Modern Urban Living</h2>
+        <p class="section-text">Each apartment at VTP Hinjewadi reflects a blend of comfort, functionality, and aesthetics — ensuring a comfortable lifestyle while maintaining a premium feel.</p>
+        <div class="features-list mt-4">
+          <div class="feature-item"><i class="fas fa-check-circle"></i><div><strong>Spacious 2 &amp; 3 BHK Configurations</strong><p>Generous room sizes designed for maximum comfort</p></div></div>
+          <div class="feature-item"><i class="fas fa-check-circle"></i><div><strong>Smart Floor Plans</strong><p>Minimal space wastage, maximum efficiency</p></div></div>
+          <div class="feature-item"><i class="fas fa-check-circle"></i><div><strong>Large Windows for Natural Light</strong><p>Bright interiors with stunning views</p></div></div>
+          <div class="feature-item"><i class="fas fa-check-circle"></i><div><strong>Quality Fittings &amp; Contemporary Finishes</strong><p>Durable, premium materials throughout</p></div></div>
+          <div class="feature-item"><i class="fas fa-check-circle"></i><div><strong>Well-Designed Modular Kitchens</strong><p>Functional kitchen spaces built for modern living</p></div></div>
+        </div>
+      </div>
+      <div class="col-lg-6" data-aos="fade-left">
+        <div class="pricing-card">
+          <div class="pricing-header">
+            <h4>Configuration &amp; Pricing</h4>
+            <span class="pricing-badge">Best Value</span>
+          </div>
+          <div class="pricing-body">
+            <div class="config-row">
+              <div class="config-type">2 BHK</div>
+              <div class="config-details">
+                <span class="config-area"><i class="fas fa-ruler-combined me-1"></i>850 – 1100 sq.ft</span>
+                <span class="config-price">Price on Request</span>
+              </div>
+              <a href="#contact" class="btn btn-config">Get Price</a>
+            </div>
+            <div class="config-divider"></div>
+            <div class="config-row">
+              <div class="config-type">3 BHK</div>
+              <div class="config-details">
+                <span class="config-area"><i class="fas fa-ruler-combined me-1"></i>1200 – 1500 sq.ft</span>
+                <span class="config-price">Price on Request</span>
+              </div>
+              <a href="#contact" class="btn btn-config">Get Price</a>
+            </div>
+          </div>
+          <div class="pricing-footer">
+            <i class="fas fa-info-circle me-2"></i>EMI options available. Contact for exclusive launch pricing.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AMENITIES SLIDER -->
+<section class="amenities-section section-pad" id="amenities">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <div class="section-label mx-auto">Lifestyle Amenities</div>
+      <h2 class="section-title">For Every Age Group</h2>
+      <p class="section-subtitle">Everything you need for a vibrant and engaging community lifestyle is right within your premises.</p>
+    </div>
+    <div class="swiper amenitiesSwiper" data-aos="fade-up">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide"><div class="amenity-card"><div class="amenity-icon"><i class="fas fa-trophy"></i></div><h5>Clubhouse</h5><p>Premium clubhouse with indoor games, lounge, and event spaces for all residents</p></div></div>
+        <div class="swiper-slide"><div class="amenity-card"><div class="amenity-icon"><i class="fas fa-dumbbell"></i></div><h5>Fitness Center</h5><p>State-of-the-art gym and fitness center for a healthy and active lifestyle</p></div></div>
+        <div class="swiper-slide"><div class="amenity-card"><div class="amenity-icon"><i class="fas fa-leaf"></i></div><h5>Landscaped Gardens</h5><p>Beautiful gardens and open green spaces designed for relaxation and serenity</p></div></div>
+        <div class="swiper-slide"><div class="amenity-card"><div class="amenity-icon"><i class="fas fa-child"></i></div><h5>Kids' Play Area</h5><p>Safe and fun play zones designed for children of all ages with modern equipment</p></div></div>
+        <div class="swiper-slide"><div class="amenity-card"><div class="amenity-icon"><i class="fas fa-running"></i></div><h5>Jogging Track</h5><p>Dedicated walking and jogging tracks winding through lush green landscapes</p></div></div>
+        <div class="swiper-slide"><div class="amenity-card"><div class="amenity-icon"><i class="fas fa-users"></i></div><h5>Community Spaces</h5><p>Dedicated spaces for social interaction, events, and community gatherings</p></div></div>
+        <div class="swiper-slide"><div class="amenity-card"><div class="amenity-icon"><i class="fas fa-swimmer"></i></div><h5>Swimming Pool</h5><p>Leisure pool area for relaxation and recreation for the entire family</p></div></div>
+        <div class="swiper-slide"><div class="amenity-card"><div class="amenity-icon"><i class="fas fa-parking"></i></div><h5>Covered Parking</h5><p>Ample covered and open parking spaces for all residents and visitors</p></div></div>
+      </div>
+      <div class="swiper-pagination"></div>
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATION SECTION -->
+<section class="location-section section-pad" id="location">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <div class="section-label mx-auto">Location Advantage</div>
+      <h2 class="section-title">Location That Works for You</h2>
+      <p class="section-subtitle">Hinjewadi is known as Pune's IT backbone, making it one of the most preferred locations for homebuyers and investors alike.</p>
+    </div>
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-5" data-aos="fade-right">
+        <div class="location-points">
+          <div class="location-point"><div class="loc-icon"><i class="fas fa-building"></i></div><div><strong>IT Parks</strong><p>Easy access to Rajiv Gandhi Infotech Park — Phase 1, 2 &amp; 3</p></div></div>
+          <div class="location-point"><div class="loc-icon"><i class="fas fa-road"></i></div><div><strong>Seamless Connectivity</strong><p>Well-connected to Wakad, Baner, Aundh and Mumbai-Pune Expressway</p></div></div>
+          <div class="location-point"><div class="loc-icon"><i class="fas fa-graduation-cap"></i></div><div><strong>Educational Institutions</strong><p>Top schools and colleges within close proximity</p></div></div>
+          <div class="location-point"><div class="loc-icon"><i class="fas fa-hospital"></i></div><div><strong>Healthcare</strong><p>Leading hospitals and medical facilities nearby</p></div></div>
+          <div class="location-point"><div class="loc-icon"><i class="fas fa-shopping-bag"></i></div><div><strong>Shopping &amp; Malls</strong><p>Premium malls, supermarkets, and retail outlets close by</p></div></div>
+        </div>
+      </div>
+      <div class="col-lg-7" data-aos="fade-left">
+        <div class="map-wrapper">
+          <iframe src="https://maps.google.com/maps?q=Hinjewadi+Phase+1+Pune+Maharashtra&t=&z=14&ie=UTF8&iwloc=&output=embed" width="100%" height="420" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FLOOR PLANS (LOCKED) -->
+<section class="floorplans-section section-pad" id="floorplans">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <div class="section-label mx-auto">Floor Plans</div>
+      <h2 class="section-title">Explore Your Perfect Home</h2>
+      <p class="section-subtitle">Smart layouts designed to maximize comfort and minimize space wastage.</p>
+    </div>
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-5" data-aos="fade-up" data-aos-delay="100">
+        <div class="floorplan-card">
+          <div class="floorplan-type">2 BHK</div>
+          <div class="floorplan-preview">
+            <img src="images/floor plan.jfif" alt="2 BHK Floor Plan" class="floorplan-real-img">
+            <div class="lock-overlay">
+              <i class="fas fa-lock fa-3x"></i>
+              <p>Floor Plan Locked</p>
+              <a href="#contact" class="btn btn-unlock">Get Floor Plan</a>
+            </div>
+          </div>
+          <div class="floorplan-info">
+            <span><i class="fas fa-ruler-combined me-1"></i>850–1100 sq.ft</span>
+            <span><i class="fas fa-bed me-1"></i>2 Beds</span>
+            <span><i class="fas fa-bath me-1"></i>2 Baths</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-5" data-aos="fade-up" data-aos-delay="200">
+        <div class="floorplan-card">
+          <div class="floorplan-type">3 BHK</div>
+          <div class="floorplan-preview">
+            <img src="images/floor plan.jfif" alt="3 BHK Floor Plan" class="floorplan-real-img">
+            <div class="lock-overlay">
+              <i class="fas fa-lock fa-3x"></i>
+              <p>Floor Plan Locked</p>
+              <a href="#contact" class="btn btn-unlock">Get Floor Plan</a>
+            </div>
+          </div>
+          <div class="floorplan-info">
+            <span><i class="fas fa-ruler-combined me-1"></i>1200–1500 sq.ft</span>
+            <span><i class="fas fa-bed me-1"></i>3 Beds</span>
+            <span><i class="fas fa-bath me-1"></i>3 Baths</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery-section section-pad" id="gallery">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <div class="section-label mx-auto">Gallery</div>
+      <h2 class="section-title">Visual Tour</h2>
+      <p class="section-subtitle">A glimpse into the world of VTP Hinjewadi — elegant spaces, vibrant amenities, and lush surroundings.</p>
+    </div>
+    <div class="row g-3">
+      <div class="col-8 col-lg-5" data-aos="fade-up" data-aos-delay="50">
+        <div class="gallery-item gi-tall"><div class="gallery-overlay"><i class="fas fa-expand"></i></div><div class="gallery-ph gi-exterior"><span>Exterior View</span></div></div>
+      </div>
+      <div class="col-4 col-lg-3 d-flex flex-column gap-3" data-aos="fade-up" data-aos-delay="100">
+        <div class="gallery-item"><div class="gallery-overlay"><i class="fas fa-expand"></i></div><div class="gallery-ph gi-living"><span>Living Room</span></div></div>
+        <div class="gallery-item"><div class="gallery-overlay"><i class="fas fa-expand"></i></div><div class="gallery-ph gi-kitchen"><span>Kitchen</span></div></div>
+      </div>
+      <div class="col-12 col-lg-4 d-flex flex-column gap-3" data-aos="fade-up" data-aos-delay="150">
+        <div class="gallery-item"><div class="gallery-overlay"><i class="fas fa-expand"></i></div><div class="gallery-ph gi-bedroom"><span>Master Bedroom</span></div></div>
+        <div class="gallery-item"><div class="gallery-overlay"><i class="fas fa-expand"></i></div><div class="gallery-ph gi-garden"><span>Landscaped Garden</span></div></div>
+      </div>
+      <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+        <div class="gallery-item"><div class="gallery-overlay"><i class="fas fa-expand"></i></div><div class="gallery-ph gi-gym"><span>Fitness Center</span></div></div>
+      </div>
+      <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-delay="250">
+        <div class="gallery-item"><div class="gallery-overlay"><i class="fas fa-expand"></i></div><div class="gallery-ph gi-club"><span>Clubhouse</span></div></div>
+      </div>
+      <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+        <div class="gallery-item"><div class="gallery-overlay"><i class="fas fa-expand"></i></div><div class="gallery-ph gi-pool"><span>Pool Area</span></div></div>
+      </div>
+      <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-delay="350">
+        <div class="gallery-item"><div class="gallery-overlay"><i class="fas fa-expand"></i></div><div class="gallery-ph gi-play"><span>Kids' Play Area</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INVESTMENT + WHY CHOOSE -->
+<section class="investment-section section-pad" id="investment">
+  <div class="container">
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-6" data-aos="fade-right">
+        <div class="section-label">Smart Investment</div>
+        <h2 class="section-title">A Smart Investment Opportunity</h2>
+        <p class="section-text">Hinjewadi has consistently shown strong growth in real estate demand due to its proximity to IT hubs and employment opportunities. Investing in VTP Hinjewadi offers both rental income potential and long-term capital appreciation.</p>
+        <div class="investment-points mt-4">
+          <div class="inv-point"><div class="inv-icon"><i class="fas fa-chart-line"></i></div><div><h6>Strong Capital Appreciation</h6><p>Hinjewadi property values have shown consistent year-over-year growth</p></div></div>
+          <div class="inv-point"><div class="inv-icon"><i class="fas fa-home"></i></div><div><h6>High Rental Demand</h6><p>IT professionals create consistent rental demand ensuring strong yields</p></div></div>
+          <div class="inv-point"><div class="inv-icon"><i class="fas fa-road"></i></div><div><h6>Infrastructure Development</h6><p>Ongoing metro and road projects further boost future value prospects</p></div></div>
+        </div>
+      </div>
+      <div class="col-lg-6" data-aos="fade-left">
+        <div class="why-choose-card">
+          <h4><i class="fas fa-star me-2"></i>Why Choose VTP Hinjewadi?</h4>
+          <p>VTP Hinjewadi stands out because it offers a complete package of location advantage, modern amenities, and well-designed homes — especially ideal for IT professionals who want to live close to their workplace without compromising on lifestyle.</p>
+          <ul class="why-list">
+            <li><i class="fas fa-check-circle"></i> Strategic location near Pune's IT corridor</li>
+            <li><i class="fas fa-check-circle"></i> Premium lifestyle amenities for all ages</li>
+            <li><i class="fas fa-check-circle"></i> Thoughtfully designed, spacious floor plans</li>
+            <li><i class="fas fa-check-circle"></i> Strong investment and rental potential</li>
+            <li><i class="fas fa-check-circle"></i> Community living with privacy &amp; security</li>
+            <li><i class="fas fa-check-circle"></i> Ideal for IT professionals &amp; families</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary-custom mt-3">Get More Details</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq-section section-pad" id="faq">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <div class="section-label mx-auto">FAQ</div>
+      <h2 class="section-title">Frequently Asked Questions</h2>
+      <p class="section-subtitle">Everything you need to know about VTP Hinjewadi Pune.</p>
+    </div>
+    <div class="row justify-content-center">
+      <div class="col-lg-8" data-aos="fade-up">
+        <div class="accordion faq-accordion" id="faqAccordion">
+          <div class="accordion-item faq-item">
+            <h2 class="accordion-header"><button class="accordion-button faq-btn" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">Why is Hinjewadi a popular residential location?</button></h2>
+            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion"><div class="accordion-body faq-body">Hinjewadi is popular due to its proximity to IT parks, strong infrastructure, and high demand for residential properties. It hosts major tech companies creating consistent demand for quality housing.</div></div>
+          </div>
+          <div class="accordion-item faq-item">
+            <h2 class="accordion-header"><button class="accordion-button faq-btn collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">What types of apartments are available in VTP Hinjewadi?</button></h2>
+            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body faq-body">The project offers 2 BHK (850–1100 sq.ft) and 3 BHK (1200–1500 sq.ft) apartments, all designed with modern layouts and premium finishes for contemporary urban living.</div></div>
+          </div>
+          <div class="accordion-item faq-item">
+            <h2 class="accordion-header"><button class="accordion-button faq-btn collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">Is VTP Hinjewadi a good investment?</button></h2>
+            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body faq-body">Yes, due to its location in a major IT hub, it offers strong rental demand and appreciation potential. Hinjewadi has shown consistent real estate growth over the years, making it a reliable investment.</div></div>
+          </div>
+          <div class="accordion-item faq-item">
+            <h2 class="accordion-header"><button class="accordion-button faq-btn collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">What amenities are available in the project?</button></h2>
+            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body faq-body">The project includes a clubhouse, fitness center, landscaped gardens, kids' play area, jogging tracks, swimming pool, community spaces, covered parking, and 24/7 security surveillance.</div></div>
+          </div>
+          <div class="accordion-item faq-item">
+            <h2 class="accordion-header"><button class="accordion-button faq-btn collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">What is the possession timeline?</button></h2>
+            <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body faq-body">This is a coming soon project. Please contact our sales team for the latest possession timeline and launch schedule details.</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT FORM -->
+<section class="contact-section section-pad" id="contact">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <div class="section-label mx-auto">Contact Us</div>
+      <h2 class="section-title">Get in Touch</h2>
+      <p class="section-subtitle">Fill in your details and our expert team will reach out to you shortly.</p>
+    </div>
+    <div class="row justify-content-center">
+      <div class="col-lg-8" data-aos="fade-up">
+        <div class="contact-form-card">
+          <form id="contactForm" onsubmit="submitContactForm(event)">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label">Full Name *</label>
+                <input type="text" class="form-control custom-input" id="contactName" placeholder="Your Full Name" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Phone Number *</label>
+                <input type="tel" class="form-control custom-input" id="contactPhone" placeholder="+91 XXXXX XXXXX" required>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Email Address</label>
+                <input type="email" class="form-control custom-input" id="contactEmail" placeholder="your@email.com">
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Preference</label>
+                <select class="form-select custom-input" id="contactPreference">
+                  <option value="">Select Preference</option>
+                  <option>2 BHK Apartment</option>
+                  <option>3 BHK Apartment</option>
+                  <option>Book Site Visit</option>
+                  <option>Get Cost Sheet</option>
+                  <option>Get Floor Plan</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <label class="form-label">Message (Optional)</label>
+                <textarea class="form-control custom-input" id="contactMessage" rows="3" placeholder="Any specific requirements or questions..."></textarea>
+              </div>
+              <div class="col-12">
+                <div class="captcha-box">
+                  <label class="form-label mb-2">Security Check *</label>
+                  <div class="d-flex align-items-center gap-3 flex-wrap">
+                    <div class="captcha-question" id="captchaQuestion">Loading...</div>
+                    <span class="captcha-eq">=</span>
+                    <input type="number" class="form-control custom-input captcha-input" id="captchaAnswer" placeholder="?" required>
+                    <button type="button" class="btn btn-captcha-refresh" onclick="refreshCaptcha()" title="Refresh"><i class="fas fa-sync-alt"></i></button>
+                  </div>
+                  <div id="captchaError" class="captcha-error d-none"><i class="fas fa-exclamation-circle me-1"></i>Incorrect answer. Please try again.</div>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="form-check privacy-check">
+                  <input class="form-check-input" type="checkbox" id="privacyCheck" required>
+                  <label class="form-check-label" for="privacyCheck">I agree to the <a href="#">Privacy Policy</a> and consent to being contacted by the sales team regarding VTP Hinjewadi.</label>
+                </div>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-form-submit w-100 btn-lg">
+                  <i class="fas fa-paper-plane me-2"></i>Send Enquiry
+                </button>
+                <p class="form-privacy text-center mt-2"><i class="fas fa-lock me-1"></i>Your details are safe with us. 100% Privacy Guaranteed.</p>
+              </div>
+            </div>
+          </form>
+          <div id="formSuccess" class="form-success-msg d-none">
+            <i class="fas fa-check-circle fa-3x mb-3"></i>
+            <h4>Thank You!</h4>
+            <p>Your enquiry has been received. Our team will contact you within 24 hours.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta-section">
+  <div class="container text-center" data-aos="fade-up">
+    <h2 class="final-cta-title">Ready to Experience Elevated Living?</h2>
+    <p class="final-cta-text">VTP Hinjewadi Pune is an excellent choice for modern living in a well-connected and rapidly developing area. Whether buying your first home or investing in Pune's growing real estate market, this project provides a strong combination of value and convenience.</p>
+    <div class="d-flex flex-wrap gap-3 justify-content-center mt-4">
+      <a href="#contact" class="btn btn-final-cta">Book a Site Visit</a>
+      <a href="tel:+919999999999" class="btn btn-final-outline"><i class="fas fa-phone me-2"></i>Call Now</a>
+      <a href="https://wa.me/919999999999" class="btn btn-final-whatsapp"><i class="fab fa-whatsapp me-2"></i>WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <div class="footer-brand">
+          <h4>VTP <span>Hinjewadi</span></h4>
+          <p>A premium residential project offering modern 2 &amp; 3 BHK apartments in the heart of Pune's IT hub — where convenience meets elevated living.</p>
+          <div class="footer-social d-flex gap-2 mt-3">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4">
+        <h6 class="footer-heading">Quick Links</h6>
+        <ul class="footer-links">
+          <li><a href="#about">About Project</a></li>
+          <li><a href="#amenities">Amenities</a></li>
+          <li><a href="#location">Location</a></li>
+          <li><a href="#floorplans">Floor Plans</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <h6 class="footer-heading">Contact Info</h6>
+        <div class="footer-contact">
+          <p><i class="fas fa-map-marker-alt"></i>Hinjewadi, Pune, Maharashtra</p>
+          <p><i class="fas fa-phone"></i><a href="tel:+919999999999">+91 99999 99999</a></p>
+          <p><i class="fab fa-whatsapp"></i><a href="https://wa.me/919999999999">WhatsApp Us</a></p>
+          <p><i class="fas fa-envelope"></i><a href="mailto:info@vtphinjewadi.com">info@vtphinjewadi.com</a></p>
+        </div>
+        <div class="rera-info mt-3">
+          <small><i class="fas fa-certificate me-1"></i>RERA Registration: Applied / Coming Soon</small>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 VTP Hinjewadi Pune. All Rights Reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Use</a></p>
+      <p class="footer-disclaimer">This is a marketing communication and not a legal offer. Prices, specifications, and availability are subject to change without notice.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- MOBILE STICKY BAR -->
+<div class="mobile-sticky-bar d-lg-none">
+  <a href="tel:+919999999999" class="sticky-btn sticky-call"><i class="fas fa-phone"></i><span>Call</span></a>
+  <a href="https://wa.me/919999999999" class="sticky-btn sticky-whatsapp"><i class="fab fa-whatsapp"></i><span>WhatsApp</span></a>
+  <a href="#contact" class="sticky-btn sticky-enquire"><i class="fas fa-envelope"></i><span>Enquire</span></a>
+</div>
+
+<!-- SCROLL TO TOP -->
+<button class="scroll-top-btn" id="scrollTopBtn" onclick="scrollToTop()">
+  <i class="fas fa-arrow-up"></i>
+</button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
